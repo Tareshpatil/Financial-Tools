@@ -1,0 +1,23 @@
+﻿<SharedFilter>
+    <data-set>
+        <relations format-version="4" relations-version="20221031" main-table="FilterHeader" file-name="(ScreenID)-(FilterName)">
+            <link from="FilterRow (FilterID)" to="FilterHeader (FilterID)" />
+            <link from="FilterHeader (NoteID)" to="Note (NoteID)" type="Note" />
+            <link from="FilterHeader (NoteID)" to="FilterHeaderKvExt (RecordID)" type="RowKvExt" />
+        </relations>
+        <layout>
+            <table name="FilterHeader">
+                <table name="FilterRow" uplink="(FilterID) = (FilterID)" />
+                <table name="Note" uplink="(NoteID) = (NoteID)" />
+                <table name="FilterHeaderKvExt" uplink="(NoteID) = (RecordID)" />
+            </table>
+        </layout>
+        <data>
+            <FilterHeader>
+                <row FilterID="f6fb5a47-2ee6-f011-ab38-3814285e67f5" UserName="admin" ScreenID="ZWFC4010" ViewName="Results" FilterName="Active Plans" IsDefault="1" IsShared="1" IsShortcut="0" IsSystem="0" IsHidden="0" FilterOrder="2">
+                    <FilterRow FilterRowNbr="1" OpenBrackets="0" DataField="ZWFTPeriodConfiguration_status" Condition="0" ValueSt="A" CloseBrackets="0" Operator="0" IsUsed="1" FilterType="0" />
+                </row>
+            </FilterHeader>
+        </data>
+    </data-set>
+</SharedFilter>

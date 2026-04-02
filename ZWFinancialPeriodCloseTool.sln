@@ -1,0 +1,44 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11408.102 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZWFinancialPeriodCloseTool", "ZWFinancialPeriodCloseTool\ZWFinancialPeriodCloseTool.csproj", "{9BC6D61A-5D4B-4D57-BC6B-5E3F9D04377E}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "ZWFinancialTool", "http://localhost/ZWFinancialTool", "{2A8BB39B-A229-9A0A-1565-2509F7238B5B}"
+	ProjectSection(WebsiteProperties) = preProject
+		UseIISExpress = "false"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/ZWFinancialTool"
+		Debug.AspNetCompiler.PhysicalPath = "..\..\..\..\ZWFinancialTool\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\ZWFinancialTool\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/ZWFinancialTool"
+		Release.AspNetCompiler.PhysicalPath = "..\..\..\..\ZWFinancialTool\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\ZWFinancialTool\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "..\..\..\..\ZWFinancialTool\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9BC6D61A-5D4B-4D57-BC6B-5E3F9D04377E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BC6D61A-5D4B-4D57-BC6B-5E3F9D04377E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A8BB39B-A229-9A0A-1565-2509F7238B5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A8BB39B-A229-9A0A-1565-2509F7238B5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C9719204-9844-4CB5-B4CB-9C96652C6671}
+	EndGlobalSection
+EndGlobal

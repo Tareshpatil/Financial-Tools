@@ -1,0 +1,32 @@
+﻿<Sql TableName="ZWFTTaskGenerationTransactions" TableSchemaXml="#CDATA">
+    <CDATA name="TableSchemaXml"><![CDATA[<table name="ZWFTTaskGenerationTransactions">
+  <col name="RefNbr" type="Int" identity="true" />
+  <col name="PlanID" type="NVarChar(50)" nullable="true" />
+  <col name="PlanName" type="NVarChar(255)" nullable="true" />
+  <col name="PeriodID" type="NVarChar(10)" nullable="true" />
+  <col name="FinPeriodID" type="NVarChar(10)" nullable="true" />
+  <col name="TaskGenerationMode" type="NVarChar(30)" nullable="true" />
+  <col name="BranchID" type="Int" nullable="true" />
+  <col name="FromYear" type="NVarChar(4)" nullable="true" />
+  <col name="ToYear" type="NVarChar(4)" nullable="true" />
+  <col name="TaskID" type="NVarChar(50)" nullable="true" />
+  <col name="TaskSummary" type="NVarChar(500)" nullable="true" />
+  <col name="WorkgroupID" type="Int" nullable="true" />
+  <col name="StartDate" type="DateTime" nullable="true" />
+  <col name="EndDate" type="DateTime" nullable="true" />
+  <col name="CreatedByID" type="UniqueIdentifier" />
+  <col name="CreatedByScreenID" type="Char(8)" />
+  <col name="CreatedDateTime" type="DateTime" />
+  <col name="LastModifiedByID" type="UniqueIdentifier" />
+  <col name="LastModifiedByScreenID" type="Char(8)" />
+  <col name="LastModifiedDateTime" type="DateTime" />
+  <col name="tstamp" type="Timestamp" />
+  <col name="PlanCreatedByID" type="UniqueIdentifier" nullable="true" />
+  <col name="PlanCreatedDateTime" type="DateTime" nullable="true" />
+  <col name="EmployeeID" type="Int" nullable="true" />
+  <col name="FinancialPeriod" type="VarChar(6)" nullable="true" />
+  <index name="PK_ZWFTPlanTaskSummary" clustered="true" primary="true" unique="true">
+    <col name="RefNbr" />
+  </index>
+</table>]]></CDATA>
+</Sql>

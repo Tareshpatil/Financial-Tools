@@ -1,0 +1,28 @@
+﻿<Sql TableName="ZWFTPeriodConfiguration" TableSchemaXml="#CDATA">
+    <CDATA name="TableSchemaXml"><![CDATA[<table name="ZWFTPeriodConfiguration">
+  <col name="RefNbr" type="Int" identity="true" />
+  <col name="PeriodID" type="VarChar(15)" />
+  <col name="BranchID" type="Int" />
+  <col name="PlanID" type="VarChar(255)" />
+  <col name="PlanName" type="VarChar(255)" />
+  <col name="FromYear" type="VarChar(10)" />
+  <col name="ToYear" type="VarChar(10)" />
+  <col name="NoteID" type="UniqueIdentifier" nullable="true" />
+  <col name="CreatedByID" type="UniqueIdentifier" />
+  <col name="CreatedByScreenID" type="Char(8)" />
+  <col name="CreatedDateTime" type="DateTime" />
+  <col name="LastModifiedByID" type="UniqueIdentifier" />
+  <col name="LastModifiedByScreenID" type="Char(8)" />
+  <col name="LastModifiedDateTime" type="DateTime" />
+  <col name="tstamp" type="Timestamp" />
+  <col name="StartDate" type="Date" nullable="true" />
+  <col name="EndDate" type="Date" nullable="true" />
+  <col name="ActionPeriodID" type="NVarChar(6)" nullable="true" />
+  <index name="PK_ZWFinancialPeriodTaskSetup" clustered="true" primary="true" unique="true">
+    <col name="RefNbr" />
+  </index>
+  <index name="UQ_ZWFTPeriodConfiguration_PeriodID" unique="true">
+    <col name="PeriodID" />
+  </index>
+</table>]]></CDATA>
+</Sql>

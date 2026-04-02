@@ -1,0 +1,21 @@
+﻿<Sql TableName="ZWFTManualTaskGenerationItem" TableSchemaXml="#CDATA">
+    <CDATA name="TableSchemaXml"><![CDATA[<table name="ZWFTManualTaskGenerationItem">
+  <col name="PlanID" type="NVarChar(15)" />
+  <col name="Selected" type="Bit" nullable="true" />
+  <col name="PlanName" type="NVarChar(60)" nullable="true" />
+  <col name="GenerationMode" type="NVarChar(20)" nullable="true" />
+  <col name="PlanPeriod" type="NVarChar(20)" nullable="true" />
+  <col name="BranchID" type="Int" nullable="true" />
+  <col name="NoteID" type="UniqueIdentifier" nullable="true" />
+  <col name="tstamp" type="Timestamp" />
+  <col name="CreatedByID" type="UniqueIdentifier" nullable="true" />
+  <col name="CreatedByScreenID" type="NVarChar(8)" nullable="true" />
+  <col name="CreatedDateTime" type="DateTime" nullable="true" />
+  <col name="LastModifiedByID" type="UniqueIdentifier" nullable="true" />
+  <col name="LastModifiedByScreenID" type="NVarChar(8)" nullable="true" />
+  <col name="LastModifiedDateTime" type="DateTime" nullable="true" />
+  <col name="LineNbr" type="Int" nullable="true" />
+  <col name="ConfiguredPeriodID" type="VarChar(20)" nullable="true" />
+  <col name="ConnectedTasks" type="VarChar(10)" nullable="true" raw-default="'View'" />
+</table>]]></CDATA>
+</Sql>
