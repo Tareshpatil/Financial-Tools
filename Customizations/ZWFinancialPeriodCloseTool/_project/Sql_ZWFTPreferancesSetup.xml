@@ -1,0 +1,15 @@
+﻿<Sql TableName="ZWFTPreferancesSetup" TableSchemaXml="#CDATA">
+    <CDATA name="TableSchemaXml"><![CDATA[<table name="ZWFTPreferancesSetup">
+  <col name="CreatedByID" type="UniqueIdentifier" />
+  <col name="CreatedByScreenID" type="Char(8)" />
+  <col name="CreatedDateTime" type="DateTime" />
+  <col name="LastModifiedByID" type="UniqueIdentifier" />
+  <col name="LastModifiedByScreenID" type="Char(8)" />
+  <col name="LastModifiedDateTime" type="DateTime" />
+  <col name="tstamp" type="Timestamp" />
+  <col name="NoteID" type="UniqueIdentifier" nullable="true" />
+  <col name="PlanNumberingID" type="VarChar(10)" nullable="true" />
+  <col name="TaskNumberingID" type="VarChar(20)" nullable="true" />
+  <col name="PeriodNumberingID" type="VarChar(20)" nullable="true" />
+</table>]]></CDATA>
+</Sql>

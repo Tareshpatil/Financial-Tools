@@ -1,0 +1,22 @@
+﻿<Sql TableName="ZWFTPlanConfiguration" TableSchemaXml="#CDATA">
+    <CDATA name="TableSchemaXml"><![CDATA[<table name="ZWFTPlanConfiguration">
+  <col name="CreatedByID" type="UniqueIdentifier" />
+  <col name="CreatedByScreenID" type="Char(8)" />
+  <col name="CreatedDateTime" type="DateTime" />
+  <col name="LastModifiedByID" type="UniqueIdentifier" />
+  <col name="LastModifiedByScreenID" type="Char(8)" />
+  <col name="LastModifiedDateTime" type="DateTime" />
+  <col name="tstamp" type="Timestamp" />
+  <col name="NoteID" type="UniqueIdentifier" nullable="true" />
+  <col name="PlanName" type="VarChar(255)" />
+  <col name="status" type="VarChar(10)" />
+  <col name="PlanId" type="VarChar(255)" />
+  <col name="IsTaskConfigured" type="Bit" default="Zero" />
+  <col name="IsTaskGenerated" type="Bit" default="Zero" />
+  <col name="ViewTasks" type="VarChar(5)" nullable="true" />
+  <col name="TaskGenerationMode" type="Char(1)" nullable="true" />
+  <index name="PK_ZWFTPlanConfiguration" clustered="true" primary="true" unique="true">
+    <col name="PlanId" />
+  </index>
+</table>]]></CDATA>
+</Sql>

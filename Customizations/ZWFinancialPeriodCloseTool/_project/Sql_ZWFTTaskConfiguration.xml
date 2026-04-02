@@ -1,0 +1,28 @@
+﻿<Sql TableName="ZWFTTaskConfiguration" TableSchemaXml="#CDATA">
+    <CDATA name="TableSchemaXml"><![CDATA[<table name="ZWFTTaskConfiguration">
+  <col name="RefNbr" type="Int" identity="true" />
+  <col name="TaskID" type="VarChar(20)" />
+  <col name="PlanID" type="VarChar(255)" />
+  <col name="Summary" type="VarChar(500)" />
+  <col name="WorkgroupID" type="Int" nullable="true" />
+  <col name="EmployeeID" type="Int" nullable="true" />
+  <col name="Subledger" type="VarChar(50)" nullable="true" />
+  <col name="ExpectedDuration" type="Int" nullable="true" />
+  <col name="DaysFromClose" type="Int" nullable="true" />
+  <col name="TaskGenerationMode" type="Char(1)" nullable="true" />
+  <col name="NoteID" type="UniqueIdentifier" nullable="true" />
+  <col name="CreatedByID" type="UniqueIdentifier" />
+  <col name="CreatedByScreenID" type="Char(8)" />
+  <col name="CreatedDateTime" type="DateTime" />
+  <col name="LastModifiedByID" type="UniqueIdentifier" />
+  <col name="LastModifiedByScreenID" type="Char(8)" />
+  <col name="LastModifiedDateTime" type="DateTime" />
+  <col name="tstamp" type="Timestamp" />
+  <index name="PK_ZWFTTaskConfiguration" clustered="true" primary="true" unique="true">
+    <col name="RefNbr" />
+  </index>
+  <index name="UQ_ZWFTTaskConfiguration_TaskID" unique="true">
+    <col name="TaskID" />
+  </index>
+</table>]]></CDATA>
+</Sql>

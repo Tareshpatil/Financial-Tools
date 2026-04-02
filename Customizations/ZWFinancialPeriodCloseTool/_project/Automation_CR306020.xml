@@ -1,0 +1,11 @@
+﻿<Automation screen="CR306020">
+    <Fields ScreenID="CR306020">
+        <Field IsActive="True" DisplayName="Plan ID" FieldName="UsrPlanID" DisableCondition="True" ObjectName="PX.Objects.CR.CRActivity" IsFromSchema="False" />
+        <Field IsActive="True" DisplayName="Plan Name" FieldName="UsrPlanName" DisableCondition="True" ObjectName="PX.Objects.CR.CRActivity" IsFromSchema="False" />
+        <Field IsActive="True" DisplayName="Branch" FieldName="UsrBranchID" DisableCondition="True" ObjectName="PX.Objects.CR.CRActivity" IsFromSchema="False" />
+        <Field IsActive="True" DisplayName="Mapped Periods" FieldName="UsrMappedPeriodsDisplay" DisableCondition="True" ObjectName="PX.Objects.CR.CRActivity" IsFromSchema="False" />
+        <Field IsActive="True" DisplayName="Subledger" FieldName="UsrSubledger" DisableCondition="True" ObjectName="PX.Objects.CR.CRActivity" IsFromSchema="False" />
+        <Field IsActive="True" DisplayName="Task Generation Method" FieldName="UsrTaskGenerationMethod" DisableCondition="True" ObjectName="PX.Objects.CR.CRActivity" IsFromSchema="False" />
+        <Field IsActive="True" DisplayName="Task ID" FieldName="UsrTaskID" DisableCondition="True" ObjectName="PX.Objects.CR.CRActivity" IsFromSchema="False" />
+    </Fields>
+</Automation>

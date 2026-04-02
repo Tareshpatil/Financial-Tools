@@ -1,0 +1,41 @@
+﻿<ScreenWithRights AccessRightsMergeRule="ApplyAndKeep">
+    <data-set>
+        <relations format-version="4" relations-version="20240201" main-table="SiteMap">
+            <link from="RolesInCache (ScreenID)" to="SiteMap (ScreenID)" />
+            <link from="RolesInGraph (ScreenID)" to="SiteMap (ScreenID)" />
+            <link from="RolesInMember (ScreenID)" to="SiteMap (ScreenID)" />
+            <link from="Roles (Rolename, ApplicationName)" to="RolesInCache (Rolename, ApplicationName)" type="FromMaster" updateable="False" />
+            <link from="Roles (Rolename, ApplicationName)" to="RolesInGraph (Rolename, ApplicationName)" type="FromMaster" updateable="False" />
+            <link from="Roles (Rolename, ApplicationName)" to="RolesInMember (Rolename, ApplicationName)" type="FromMaster" updateable="False" />
+        </relations>
+        <layout>
+            <table name="SiteMap">
+                <table name="RolesInCache" uplink="(ScreenID) = (ScreenID)" />
+                <table name="RolesInGraph" uplink="(ScreenID) = (ScreenID)" />
+                <table name="RolesInMember" uplink="(ScreenID) = (ScreenID)" />
+            </table>
+            <table name="Roles" />
+        </layout>
+        <data>
+            <SiteMap>
+                <row Title="Period-to-Plan History" Url="~/GenericInquiry/GenericInquiry.aspx?id=8174c684-cfbf-452c-99e0-aaf77eaf3608" ScreenID="ZWFC4040" NodeID="3e5fd577-c94b-4387-8203-d382764fcb82" ParentID="00000000-0000-0000-0000-000000000000" SelectedUI="E">
+                    <RolesInGraph Rolename="READONLY" ApplicationName="/" Accessrights="1" />
+                    <RolesInGraph Rolename="Portal Admin" ApplicationName="/" Accessrights="4" />
+                    <RolesInGraph Rolename="Internal User" ApplicationName="/" Accessrights="0" />
+                    <RolesInGraph Rolename="DEMO" ApplicationName="/" Accessrights="4" />
+                    <RolesInGraph Rolename="Administrator" ApplicationName="/" Accessrights="4" />
+                    <RolesInGraph Rolename="AcumaticaSupport" ApplicationName="/" Accessrights="4" />
+                    <RolesInGraph Rolename="*" ApplicationName="/" Accessrights="0" />
+                </row>
+            </SiteMap>
+            <Roles>
+                <row Rolename="READONLY" ApplicationName="/" Descr="Read only role" Guest="0" />
+                <row Rolename="Portal Admin" ApplicationName="/" Descr="Access to portal configuration" Guest="0" />
+                <row Rolename="Internal User" ApplicationName="/" Descr="Allows the user to change personal  settings, and view Help" Guest="0" />
+                <row Rolename="DEMO" ApplicationName="/" Descr="Demo role for eval (add branch roles)" Guest="0" />
+                <row Rolename="Administrator" ApplicationName="/" Descr="System Administrator" Guest="0" />
+                <row Rolename="AcumaticaSupport" ApplicationName="/" Descr="Role for Acumatica Support. Access similar to Administrator except for User Management, Security Settings and Access Management." Guest="0" />
+            </Roles>
+        </data>
+    </data-set>
+</ScreenWithRights>

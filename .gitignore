@@ -1,0 +1,9 @@
+.vs/*
+.vs/
+/binding.txt
+/folder.lnk
+/Solution.bat
+/Solution.lnk
+/ZWFinancialPeriodCloseTool/obj
+.vscode
+/.git
