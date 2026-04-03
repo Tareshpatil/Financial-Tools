@@ -14,6 +14,7 @@
         <Template>
 	<px:PXLayoutRule LabelsWidth="200px" ColumnWidth="" runat="server" ID="CstPXLayoutRule4" StartRow="True" ></px:PXLayoutRule>
             <px:PXSelector runat="server" ID="CstPXSelector9" DataField="PlanID" CommitChanges="True"></px:PXSelector>
+            <px:PXDateTimeEdit runat="server" ID="CstPXDateTimeEditPeriodEndDate" DataField="PeriodEndDate" Enabled="False"></px:PXDateTimeEdit>
 	<px:PXDropDown LabelWidth="" CommitChanges="True" runat="server" ID="CstPXDropDown1" DataField="TaskGenerationMode" ></px:PXDropDown>
             <px:PXLayoutRule runat="server" ID="CstPXLayoutRule12" StartColumn="True" ></px:PXLayoutRule>
             <px:PXTextEdit Width="250px" runat="server" ID="CstPXTextEdit11" DataField="PlanName" Enabled="False"></px:PXTextEdit>

@@ -38,6 +38,15 @@ namespace ZWFinancialPeriodCloseTool
         public abstract class planName : PX.Data.BQL.BqlString.Field<planName> { }
         #endregion
 
+
+
+        #region PeriodEndDate
+        [PXDate]
+        [PXUIField(DisplayName = "Period End Date", Enabled = false)]
+        public virtual DateTime? PeriodEndDate { get; set; }
+        public abstract class periodEndDate : PX.Data.BQL.BqlDateTime.Field<periodEndDate> { }
+        #endregion
+
         #region TaskGenerationMode
         [PXString(1)]
         //[PXDefault(Descriptor.Constants.TaskGenerationMode.Automatic)]

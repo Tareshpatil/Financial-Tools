@@ -26,7 +26,7 @@ namespace ZWFinancialPeriodCloseTool.Descriptor
         public const string FromYearRequired = "Please enter valid From Year";
         public const string ToYearRequired = "Please enter valid To Year";
         public const string AutomaticGenerationModeWarning = "Tasks will be automatically scheduled using their configuration:\n" + "Start Date = Period End Date + Days From Close,\n" + "End Date = Start Date + Expected Duration.";
-
+        public const string SelectedPlanNotMappedToAnyPeriod = "Selected plan is not mapped to any period";
 
 
     }
