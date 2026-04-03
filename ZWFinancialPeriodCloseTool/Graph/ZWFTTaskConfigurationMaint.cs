@@ -365,6 +365,39 @@ namespace ZWFinancialPeriodCloseTool
                     ? plan.TaskGenerationNote
                     : null;
             }
+
+            var mappedPeriods = PXSelect<
+                ZWFTPeriodConfiguration,
+                Where<ZWFTPeriodConfiguration.planid,
+                    Equal<Required<ZWFTPeriodConfiguration.planid>>>>
+                .Select(this, filter.PlanID)
+                .RowCast<ZWFTPeriodConfiguration>()
+                .ToList();
+
+            DateTime? mappedPeriodEndDate = mappedPeriods
+                .Where(x => x.EndDate != null)
+                .Select(x => x.EndDate)
+                .DefaultIfEmpty()
+                .Max();
+
+            e.Cache.SetValueExt<ZWFTTaskFilter.periodEndDate>(filter, mappedPeriodEndDate);
+
+            if (!mappedPeriods.Any() && !string.IsNullOrWhiteSpace(filter.PlanID))
+            {
+                e.Cache.RaiseExceptionHandling<ZWFTTaskFilter.periodEndDate>(
+                    filter,
+                    null,
+                    new PXSetPropertyException(
+                        Messages.SelectedPlanNotMappedToAnyPeriod,
+                        PXErrorLevel.Warning));
+            }
+            else
+            {
+                e.Cache.RaiseExceptionHandling<ZWFTTaskFilter.periodEndDate>(
+                    filter,
+                    mappedPeriodEndDate,
+                    null);
+            }
         }
 
         protected virtual void _(Events.RowPersisted<ZWFTTaskConfiguration> e)
